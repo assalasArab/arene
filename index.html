@@ -52,6 +52,12 @@ button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
 #bCoupe:active{transform:translateY(3px);box-shadow:0 1px 0 #0006}
 body.arena #bCoupe,body.dedans #bCoupe{display:none}
 #bGraph{position:fixed;right:12px;top:132px;width:44px;height:44px;border-radius:50%;background:linear-gradient(#4a3f34,#2b2620);color:#fbf3e4;font:400 21px/1 "Lilita One";border:3px solid #fbf3e4;box-shadow:0 4px 0 #0006;padding:0}
+#salle{position:fixed;left:12px;top:62px;background:#2b2620cc;color:#fbf3e4;font:800 12px Nunito,sans-serif;padding:5px 12px 5px 10px;border-radius:999px;border:2px solid #fbf3e4aa;pointer-events:none;display:flex;align-items:center;gap:6px}
+#salle i{width:8px;height:8px;border-radius:50%;background:#7fd06a;box-shadow:0 0 0 2px #7fd06a44}
+#salle b{font-family:"Lilita One";font-weight:400;font-size:14px;color:#ffd36a}
+body.arena #salle{display:none}
+.pseudo{display:flex;flex-direction:column;gap:4px;margin:8px 0}
+.pseudo input{font:700 15px Nunito,sans-serif;padding:8px 10px;border-radius:10px;border:2px solid #d9cbb3;background:#fffaf1;color:#2b2620}
 #bGraph:active{transform:translateY(3px);box-shadow:0 1px 0 #0006}
 body.arena #bGraph{display:none}
 #fps{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 6px);transform:translateX(-50%);background:#2b2620cc;color:#fbf3e4;font:800 12px Nunito,sans-serif;padding:3px 10px;border-radius:999px;pointer-events:none;z-index:5}
@@ -99,7 +105,7 @@ body.arena #bGraph{display:none}
 </head>
 <body>
 <canvas id="cv"></canvas>
-<div id="title">Arène de Fonte · test 3D</div><div id="wallet"></div>
+<div id="title">Arène de Fonte · test 3D</div><div id="wallet"></div><div id="salle" class="hide" role="status" aria-live="polite"></div>
 <button id="bCoupe" aria-label="Coiffeur et vestiaire : changer de tenue, de coupe, de couleur" title="Coiffeur et vestiaire (touche C)">✂ Look</button>
 <button id="bGraph" aria-label="Graphismes : régler l'image pour ton téléphone" title="Graphismes">⚙</button><div id="fps" class="hide"></div>
 <div id="tip">Place de Fonte · ZQSD pour marcher · E pour interagir</div>
